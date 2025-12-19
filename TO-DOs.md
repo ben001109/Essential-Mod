@@ -20,7 +20,7 @@
 - Update any help/tooltip text to mention in-game requests (optional).
 - Manual tests: SPS accept/deny, multiplayer accept/deny, expired token, reuse before expiry, non-friend confirmation.
 
-### Plan B (New packet, new branch)
+### Plan B (New packet, new branch created)
 - Create a new git branch for Plan B (name to be decided).
 - Add new request/response packets under `subprojects/infra/.../packet/social`.
 - Add new packet handler under `src/main/kotlin/gg/essential/network/connectionmanager/social/handler/`.
