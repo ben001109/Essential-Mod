@@ -2,7 +2,7 @@
 
 ## English
 
-### Plan A (Reuse existing Discord join request packet)
+### Plan A (Reuse existing Discord join request packet branch created)
 - Create a backup branch for Plan A before starting implementation.
 - Define join secret format extension (source=dm, expiry timestamp, mode).
 - Add helper to build/parse/validate join secrets (expiry + mode checks).
